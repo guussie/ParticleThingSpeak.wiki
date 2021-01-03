@@ -20,4 +20,4 @@ Click Advanced, then create a Custom form. The Field declarations should look as
 
 ![Field declarations](https://photos.google.com/search/_tra_/photo/AF1QipMB9fGdx1R5HRQeUswDXXllj-_NHTACXSWSxM5F)
 
-
+[Field declarations](https://photos.google.com/search/_tra_/photo/AF1QipMB9fGdx1R5HRQeUswDXXllj-_NHTACXSWSxM5F)
