@@ -18,6 +18,6 @@ The EventName should be the same as used in the Particle.publish common (in this
 
 Click Advanced, then create a Custom form. The Field declarations should look as below.
 
-![Field declarations](https://imgur.com/a/d7BkHqd)
+![Field declarations](https://photos.google.com/search/_tra_/photo/AF1QipMB9fGdx1R5HRQeUswDXXllj-_NHTACXSWSxM5F)
 
 
